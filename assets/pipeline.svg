@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Data pipeline architecture illustration</title><desc id="desc">Source systems flowing through ingestion, transformation, quality controls and business intelligence.</desc>
+<rect width="900" height="520" rx="34" fill="#F8FBFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8BAFD9"/></marker></defs>
+<text x="54" y="66" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#0B1930">Trusted analytics flow</text>
+<g font-family="Arial,sans-serif">
+<rect x="54" y="112" width="150" height="72" rx="18" fill="#fff" stroke="#DCE6F3" stroke-width="2"/><text x="78" y="142" font-size="14" fill="#58708F">Sources</text><text x="78" y="167" font-size="17" font-weight="700" fill="#0B1930">Product · CRM</text>
+<rect x="54" y="224" width="150" height="72" rx="18" fill="#fff" stroke="#DCE6F3" stroke-width="2"/><text x="78" y="254" font-size="14" fill="#58708F">Sources</text><text x="78" y="279" font-size="17" font-weight="700" fill="#0B1930">Billing · CSV</text>
+<rect x="54" y="336" width="150" height="72" rx="18" fill="#fff" stroke="#DCE6F3" stroke-width="2"/><text x="78" y="366" font-size="14" fill="#58708F">Sources</text><text x="78" y="391" font-size="17" font-weight="700" fill="#0B1930">APIs · Events</text>
+<line x1="204" y1="148" x2="284" y2="220" stroke="#8BAFD9" stroke-width="3" marker-end="url(#arrow)"/><line x1="204" y1="260" x2="284" y2="260" stroke="#8BAFD9" stroke-width="3" marker-end="url(#arrow)"/><line x1="204" y1="372" x2="284" y2="300" stroke="#8BAFD9" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="296" y="190" width="150" height="140" rx="22" fill="#EAF3FF" stroke="#C8DCF5" stroke-width="2"/><text x="325" y="229" font-size="14" fill="#58708F">Ingest &amp; orchestrate</text><text x="325" y="260" font-size="19" font-weight="700" fill="#165DCA">Airflow</text><text x="325" y="287" font-size="16" fill="#0B1930">AWS Glue · APIs</text>
+<line x1="446" y1="260" x2="514" y2="260" stroke="#8BAFD9" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="526" y="112" width="150" height="130" rx="22" fill="#fff" stroke="#DCE6F3" stroke-width="2"/><text x="552" y="150" font-size="14" fill="#58708F">Model &amp; transform</text><text x="552" y="181" font-size="19" font-weight="700" fill="#0B1930">SQL · dbt</text><text x="552" y="208" font-size="16" fill="#58708F">Data marts</text>
+<rect x="526" y="278" width="150" height="130" rx="22" fill="#fff" stroke="#DCE6F3" stroke-width="2"/><text x="552" y="316" font-size="14" fill="#58708F">Validate &amp; govern</text><text x="552" y="347" font-size="19" font-weight="700" fill="#0B1930">Quality tests</text><text x="552" y="374" font-size="16" fill="#58708F">Metric dictionary</text>
+<line x1="601" y1="242" x2="601" y2="276" stroke="#8BAFD9" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="676" y1="260" x2="744" y2="260" stroke="#8BAFD9" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="756" y="164" width="104" height="192" rx="22" fill="#0B2A52"/><text x="778" y="207" font-size="14" fill="#BBD7F8">Deliver</text><text x="778" y="239" font-size="18" font-weight="700" fill="#fff">Power BI</text><text x="778" y="270" font-size="18" font-weight="700" fill="#fff">Looker</text><text x="778" y="301" font-size="18" font-weight="700" fill="#fff">Tableau</text><circle cx="808" cy="331" r="8" fill="#62D3B5"/>
+</g></svg>

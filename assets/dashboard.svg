@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Analytics dashboard illustration</title><desc id="desc">A stylized dashboard with KPI cards, a line trend and bar chart.</desc>
+<rect width="900" height="560" rx="34" fill="#F8FBFF"/>
+<rect x="34" y="34" width="832" height="492" rx="24" fill="#FFFFFF" stroke="#DCE6F3" stroke-width="2"/>
+<rect x="62" y="64" width="192" height="86" rx="18" fill="#EAF3FF"/>
+<rect x="272" y="64" width="192" height="86" rx="18" fill="#F4F8FD" stroke="#DCE6F3"/>
+<rect x="482" y="64" width="192" height="86" rx="18" fill="#F4F8FD" stroke="#DCE6F3"/>
+<rect x="692" y="64" width="146" height="86" rx="18" fill="#F4F8FD" stroke="#DCE6F3"/>
+<text x="82" y="93" font-family="Arial,sans-serif" font-size="14" fill="#58708F">Trusted KPIs</text>
+<text x="82" y="128" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#165DCA">38%</text>
+<text x="292" y="93" font-family="Arial,sans-serif" font-size="14" fill="#58708F">Refresh time</text>
+<text x="292" y="128" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#0B1930">Faster</text>
+<text x="502" y="93" font-family="Arial,sans-serif" font-size="14" fill="#58708F">Data quality</text>
+<text x="502" y="128" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#0B1930">Validated</text>
+<text x="712" y="93" font-family="Arial,sans-serif" font-size="14" fill="#58708F">BI</text>
+<text x="712" y="128" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#0B1930">Live</text>
+<rect x="62" y="178" width="516" height="302" rx="20" fill="#FFFFFF" stroke="#DCE6F3"/>
+<text x="86" y="214" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0B1930">Product engagement trend</text>
+<line x1="91" y1="430" x2="548" y2="430" stroke="#DCE6F3" stroke-width="2"/>
+<line x1="91" y1="370" x2="548" y2="370" stroke="#EDF2F8"/>
+<line x1="91" y1="310" x2="548" y2="310" stroke="#EDF2F8"/>
+<line x1="91" y1="250" x2="548" y2="250" stroke="#EDF2F8"/>
+<path d="M92 404 C150 392 166 342 220 360 S305 327 350 305 S430 286 474 248 S520 234 548 214" fill="none" stroke="#165DCA" stroke-width="6" stroke-linecap="round"/>
+<path d="M92 404 C150 392 166 342 220 360 S305 327 350 305 S430 286 474 248 S520 234 548 214 L548 430 L92 430Z" fill="#EAF3FF" opacity=".85"/>
+<circle cx="220" cy="360" r="7" fill="#fff" stroke="#165DCA" stroke-width="4"/><circle cx="350" cy="305" r="7" fill="#fff" stroke="#165DCA" stroke-width="4"/><circle cx="474" cy="248" r="7" fill="#fff" stroke="#165DCA" stroke-width="4"/>
+<rect x="602" y="178" width="236" height="302" rx="20" fill="#FFFFFF" stroke="#DCE6F3"/>
+<text x="626" y="214" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0B1930">Funnel health</text>
+<rect x="628" y="258" width="182" height="34" rx="9" fill="#165DCA"/><rect x="642" y="310" width="154" height="34" rx="9" fill="#2F7EE6"/><rect x="659" y="362" width="120" height="34" rx="9" fill="#72A8ED"/><rect x="676" y="414" width="86" height="34" rx="9" fill="#B5D2F6"/>
+</svg>
